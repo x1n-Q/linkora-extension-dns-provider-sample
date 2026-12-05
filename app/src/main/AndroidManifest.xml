@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <application
+        android:allowBackup="false"
+        android:label="@string/app_name"
+        android:supportsRtl="true">
+        <service
+            android:name=".SampleSubdomainModuleService"
+            android:enabled="true"
+            android:exported="true"
+            android:permission="${linkoraModulePermission}">
+            <intent-filter>
+                <action android:name="top.linkora.module.BIND" />
+            </intent-filter>
+            <meta-data android:name="top.linkora.module.ID" android:value="dev.linkora.community.subdomain-sample" />
+            <meta-data android:name="top.linkora.module.NAME" android:value="Community Subdomain Sample" />
+            <meta-data android:name="top.linkora.module.KIND" android:value="extension" />
+            <meta-data android:name="top.linkora.module.VERSION" android:value="0.1.0" />
+            <meta-data android:name="top.linkora.module.HOST_API_MIN" android:value="1" />
+            <meta-data android:name="top.linkora.module.HOST_API_MAX" android:value="1" />
+            <meta-data android:name="top.linkora.module.CAPABILITIES" android:value="network.hostname.provision,network.tunnel.control" />
+            <meta-data android:name="top.linkora.module.OPTIONAL" android:value="true" />
+        </service>
+    </application>
+
+</manifest>

@@ -1,0 +1,1 @@
+-keep class dev.linkora.community.sample.subdomain.SampleSubdomainModuleService { *; }
