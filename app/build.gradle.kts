@@ -4,7 +4,7 @@ plugins {
 
 android {
     namespace = "dev.linkora.community.sample.subdomain"
-    compileSdk = 37
+    compileSdk = 36
 
     defaultConfig {
         applicationId = "dev.linkora.community.sample.subdomain"
